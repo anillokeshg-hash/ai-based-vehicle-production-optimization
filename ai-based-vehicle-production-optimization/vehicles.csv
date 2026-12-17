@@ -1,0 +1,4 @@
+model,profit,assembly_hours,paint_hours,steel_tonnes,engines
+Hatchback,900,18,3,0.9,1
+Sedan,1400,24,4,1.2,1
+SUV,2200,32,5,1.6,1
